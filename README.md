@@ -118,6 +118,15 @@
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/element-hq/element-call">Element-call</a></td>
+    <td><a href="https://call.element.io">🌐</a></td>
+    <td>
+      <a href="https://github.com/element-hq/element-call/stargazers">
+         <img src="https://img.shields.io/github/stars/element-hq/element-call?style=plastic">
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/jech/galene">Galene</a></td>
     <td><a href="https://galene.org/">🌐</a></td>
     <td>
