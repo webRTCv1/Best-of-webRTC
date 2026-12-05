@@ -163,6 +163,15 @@
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/miroslavpejic85/mirotalk-lk">MiroTalk LK</a></td>
+    <td><a href="https://lk.miro.talk">🌐</a></td>
+    <td>
+      <a href="https://github.com/miroslavpejic85/mirotalk-lk/stargazers">
+         <img src="https://img.shields.io/github/stars/miroslavpejic85/mirotalk-lk?style=plastic">
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/miroslavpejic85/mirotalkrnd">MiroTalk RND</a></td>
     <td><a href="https://rnd.mirotalk.com">🌐</a></td>
     <td>
