@@ -329,6 +329,15 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td><a href="https://github.com/ricco020/vpn-leak-guard">VPN Leak Guard</a></td>
+    <td><a href="https://chromewebstore.google.com/detail/dlpikagegmmcphbaalmcedldgpnononn">🌐</a></td>
+    <td>
+      <a href="https://github.com/ricco020/vpn-leak-guard/stargazers">
+         <img src="https://img.shields.io/github/stars/ricco020/vpn-leak-guard?style=plastic">
+      </a>
+    </td>
+  </tr>
 </table>
 </div>
 </details>
