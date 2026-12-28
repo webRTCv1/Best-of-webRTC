@@ -136,6 +136,15 @@
     </td>
   </tr>
   <tr>
+    <td><a href="https://github.com/kuroi17/hangout">hngt</a></td>
+    <td><a href="https://hangouttt.me">🌐</a></td>
+    <td>
+      <a href="https://github.com/kuroi17/hangout/stargazers">
+         <img src="https://img.shields.io/github/stars/kuroi17/hangout?style=plastic">
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td><a href="https://github.com/suitenumerique/meet">Meet</a></td>
     <td><a href="https://lasuite.numerique.gouv.fr/produits/visio">🌐</a></td>
     <td>
